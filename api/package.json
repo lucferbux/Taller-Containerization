@@ -23,7 +23,7 @@
     "src"
   ],
   "dependencies": {
-    "bcrypt": "^5.1.0",
+    "bcrypt": "^6.0.0",
     "body-parser": "^1.19.0",
     "compression": "^1.7.4",
     "cookie-parser": "^1.4.4",
@@ -37,7 +37,7 @@
     "joi": "^17.8.3",
     "jsonwebtoken": "^9.0.0",
     "module-alias": "^2.2.2",
-    "mongoose": "^5.7.7",
+    "mongoose": "^6.13.15",
     "util": "^0.11.1",
     "winston": "^3.2.1"
   },
@@ -71,8 +71,8 @@
     "eslint-plugin-jsx-a11y": "^6.5.1",
     "eslint-plugin-prettier": "^4.0.0",
     "jsdoc": "^4.0.2",
-    "mocha": "^10.2.0",
-    "nodemon": "^2.0.9",
+    "mocha": "^12.0.3",
+    "nodemon": "^2.0.22",
     "source-map-loader": "^0.2.4",
     "supertest": "^6.3.3",
     "swagger-jsdoc": "^6.2.8",
